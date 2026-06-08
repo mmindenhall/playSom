@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		3A8F12AAE69B7DFAE55F89D3 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 892EC0878B361569B4E05B72 /* Cocoa.framework */; };
+		61C8CC1113671D5972B2F5FB /* SomaFMServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */; };
 		769E11B41D174E069187F65F /* TrackParseableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10291EE2F1AFA6016EFC1889 /* TrackParseableTests.swift */; };
 		939F65644657C8BE647A7E35 /* ChannelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */; };
 		A10001AA /* playSomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001AB /* playSomApp.swift */; };
@@ -71,6 +72,7 @@
 		A10019AB /* MarqueeText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarqueeText.swift; sourceTree = "<group>"; };
 		A10020AB /* GlassModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassModifiers.swift; sourceTree = "<group>"; };
 		A10021AB /* TrackParseable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackParseable.swift; sourceTree = "<group>"; };
+		C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SomaFMServiceTests.swift; sourceTree = "<group>"; };
 		D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChannelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -195,6 +197,7 @@
 				10291EE2F1AFA6016EFC1889 /* TrackParseableTests.swift */,
 				D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */,
 				8EC1B0D4C04B61DD6E121E94 /* FavoritesServiceTests.swift */,
+				C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */,
 			);
 			name = playSomTests;
 			path = playSomTests;
@@ -324,6 +327,7 @@
 				769E11B41D174E069187F65F /* TrackParseableTests.swift in Sources */,
 				939F65644657C8BE647A7E35 /* ChannelTests.swift in Sources */,
 				C631F61870FE9C1EDC66FDFC /* FavoritesServiceTests.swift in Sources */,
+				61C8CC1113671D5972B2F5FB /* SomaFMServiceTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
