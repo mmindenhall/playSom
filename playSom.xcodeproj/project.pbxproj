@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3A8F12AAE69B7DFAE55F89D3 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 892EC0878B361569B4E05B72 /* Cocoa.framework */; };
 		A10001AA /* playSomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001AB /* playSomApp.swift */; };
 		A10002AA /* Channel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002AB /* Channel.swift */; };
 		A10003AA /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10003AB /* AudioPlayer.swift */; };
@@ -26,9 +27,23 @@
 		A10019AA /* MarqueeText.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10019AB /* MarqueeText.swift */; };
 		A10020AA /* GlassModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10020AB /* GlassModifiers.swift */; };
 		A10021AA /* TrackParseable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10021AB /* TrackParseable.swift */; };
+		E3E51A7A7E6F395106E010E4 /* playSomTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77CB7E9B8E0F2ABF189CDA85 /* playSomTests.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		7F0F6A39B0D472B6BB1FFAC8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000200 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1000100;
+			remoteInfo = playSom;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		77CB7E9B8E0F2ABF189CDA85 /* playSomTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = playSomTests.swift; sourceTree = "<group>"; };
+		892EC0878B361569B4E05B72 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		A07CE169B263D3BCCC76C03B /* playSomTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = playSomTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000FF /* playSom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = playSom.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10001AB /* playSomApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = playSomApp.swift; sourceTree = "<group>"; };
 		A10002AB /* Channel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Channel.swift; sourceTree = "<group>"; };
@@ -61,14 +76,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E41E5AB2CECFBB3B3B327605 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A8F12AAE69B7DFAE55F89D3 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A1000000 /* root */ = {
+		2CCA66F84631304FA89EA915 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D38B823DA49B34A4FB39B9E2 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A1000000 = {
 			isa = PBXGroup;
 			children = (
 				A1000010 /* playSom */,
 				A1000020 /* Products */,
+				2CCA66F84631304FA89EA915 /* Frameworks */,
+				E67829C1B97A55E8AD4CF981 /* playSomTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -91,6 +124,7 @@
 			isa = PBXGroup;
 			children = (
 				A10000FF /* playSom.app */,
+				A07CE169B263D3BCCC76C03B /* playSomTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -140,6 +174,23 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
+		D38B823DA49B34A4FB39B9E2 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				892EC0878B361569B4E05B72 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		E67829C1B97A55E8AD4CF981 /* playSomTests */ = {
+			isa = PBXGroup;
+			children = (
+				77CB7E9B8E0F2ABF189CDA85 /* playSomTests.swift */,
+			);
+			name = playSomTests;
+			path = playSomTests;
+			sourceTree = SOURCE_ROOT;
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -159,6 +210,24 @@
 			productName = playSom;
 			productReference = A10000FF /* playSom.app */;
 			productType = "com.apple.product-type.application";
+		};
+		BD070F36477CC29B6E187E2D /* playSomTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F2DA63719B453F70F8302FD /* Build configuration list for PBXNativeTarget "playSomTests" */;
+			buildPhases = (
+				C01AF8C9C10D6A0D4E0294FF /* Sources */,
+				E41E5AB2CECFBB3B3B327605 /* Frameworks */,
+				4796755D76A511B61F9EA30F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3915125D0F0BE6EEFD82E06C /* PBXTargetDependency */,
+			);
+			name = playSomTests;
+			productName = playSomTests;
+			productReference = A07CE169B263D3BCCC76C03B /* playSomTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -183,17 +252,25 @@
 				de,
 				Base,
 			);
-			mainGroup = A1000000 /* root */;
+			mainGroup = A1000000;
 			productRefGroup = A1000020 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				A1000100 /* playSom */,
+				BD070F36477CC29B6E187E2D /* playSomTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		4796755D76A511B61F9EA30F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A1000DDD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -230,9 +307,70 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C01AF8C9C10D6A0D4E0294FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3E51A7A7E6F395106E010E4 /* playSomTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		3915125D0F0BE6EEFD82E06C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = playSom;
+			target = A1000100 /* playSom */;
+			targetProxy = 7F0F6A39B0D472B6BB1FFAC8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		515F14B7266DCC7FA77DF42C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tobiaslettenmeier.playSomTests;
+				PRODUCT_MODULE_NAME = "$(PRODUCT_NAME:c99extidentifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/playSom.app/Contents/MacOS/playSom";
+			};
+			name = Release;
+		};
+		71AAAB996FEA7A6997CC1C81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tobiaslettenmeier.playSomTests;
+				PRODUCT_MODULE_NAME = "$(PRODUCT_NAME:c99extidentifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/playSom.app/Contents/MacOS/playSom";
+			};
+			name = Debug;
+		};
 		A1000301 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -396,6 +534,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		9F2DA63719B453F70F8302FD /* Build configuration list for PBXNativeTarget "playSomTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				515F14B7266DCC7FA77DF42C /* Release */,
+				71AAAB996FEA7A6997CC1C81 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A1000300 /* Build configuration list for PBXProject "playSom" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
