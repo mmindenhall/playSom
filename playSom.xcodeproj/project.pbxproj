@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		34171A74DA5F0F6F52B6658D /* ImageCacheByteCapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C940B44E407470D79D7818B /* ImageCacheByteCapTests.swift */; };
 		372E343F518401152E6A7D27 /* RadioViewModelFilterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7AABCF19B93635391B21906 /* RadioViewModelFilterTests.swift */; };
 		3A8F12AAE69B7DFAE55F89D3 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 892EC0878B361569B4E05B72 /* Cocoa.framework */; };
 		61C8CC1113671D5972B2F5FB /* SomaFMServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */; };
@@ -48,6 +49,7 @@
 
 /* Begin PBXFileReference section */
 		10291EE2F1AFA6016EFC1889 /* TrackParseableTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TrackParseableTests.swift; sourceTree = "<group>"; };
+		6C940B44E407470D79D7818B /* ImageCacheByteCapTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImageCacheByteCapTests.swift; sourceTree = "<group>"; };
 		77CB7E9B8E0F2ABF189CDA85 /* playSomTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = playSomTests.swift; sourceTree = "<group>"; };
 		892EC0878B361569B4E05B72 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
 		8EC1B0D4C04B61DD6E121E94 /* FavoritesServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FavoritesServiceTests.swift; sourceTree = "<group>"; };
@@ -204,6 +206,7 @@
 				C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */,
 				E7AABCF19B93635391B21906 /* RadioViewModelFilterTests.swift */,
 				AF2267EAF2C4CE808E60993A /* ImageCacheCountCapTests.swift */,
+				6C940B44E407470D79D7818B /* ImageCacheByteCapTests.swift */,
 			);
 			name = playSomTests;
 			path = playSomTests;
@@ -336,6 +339,7 @@
 				61C8CC1113671D5972B2F5FB /* SomaFMServiceTests.swift in Sources */,
 				372E343F518401152E6A7D27 /* RadioViewModelFilterTests.swift in Sources */,
 				E8B4EA391079832CFA09C946 /* ImageCacheCountCapTests.swift in Sources */,
+				34171A74DA5F0F6F52B6658D /* ImageCacheByteCapTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
