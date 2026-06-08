@@ -13,6 +13,7 @@
 		61C8CC1113671D5972B2F5FB /* SomaFMServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */; };
 		769E11B41D174E069187F65F /* TrackParseableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10291EE2F1AFA6016EFC1889 /* TrackParseableTests.swift */; };
 		939F65644657C8BE647A7E35 /* ChannelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */; };
+		94C5F9E3AF1B5FD574C14DC7 /* RadioViewModelLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3993496C9E9243CE4B777F /* RadioViewModelLifecycleTests.swift */; };
 		A10001AA /* playSomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001AB /* playSomApp.swift */; };
 		A10002AA /* Channel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002AB /* Channel.swift */; };
 		A10003AA /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10003AB /* AudioPlayer.swift */; };
@@ -76,6 +77,7 @@
 		A10019AB /* MarqueeText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarqueeText.swift; sourceTree = "<group>"; };
 		A10020AB /* GlassModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassModifiers.swift; sourceTree = "<group>"; };
 		A10021AB /* TrackParseable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackParseable.swift; sourceTree = "<group>"; };
+		AB3993496C9E9243CE4B777F /* RadioViewModelLifecycleTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RadioViewModelLifecycleTests.swift; sourceTree = "<group>"; };
 		AF2267EAF2C4CE808E60993A /* ImageCacheCountCapTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImageCacheCountCapTests.swift; sourceTree = "<group>"; };
 		C02734C68D3F5FCAD9310B41 /* SomaFMServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SomaFMServiceTests.swift; sourceTree = "<group>"; };
 		D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChannelTests.swift; sourceTree = "<group>"; };
@@ -207,6 +209,7 @@
 				E7AABCF19B93635391B21906 /* RadioViewModelFilterTests.swift */,
 				AF2267EAF2C4CE808E60993A /* ImageCacheCountCapTests.swift */,
 				6C940B44E407470D79D7818B /* ImageCacheByteCapTests.swift */,
+				AB3993496C9E9243CE4B777F /* RadioViewModelLifecycleTests.swift */,
 			);
 			name = playSomTests;
 			path = playSomTests;
@@ -340,6 +343,7 @@
 				372E343F518401152E6A7D27 /* RadioViewModelFilterTests.swift in Sources */,
 				E8B4EA391079832CFA09C946 /* ImageCacheCountCapTests.swift in Sources */,
 				34171A74DA5F0F6F52B6658D /* ImageCacheByteCapTests.swift in Sources */,
+				94C5F9E3AF1B5FD574C14DC7 /* RadioViewModelLifecycleTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
