@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		3A8F12AAE69B7DFAE55F89D3 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 892EC0878B361569B4E05B72 /* Cocoa.framework */; };
 		769E11B41D174E069187F65F /* TrackParseableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10291EE2F1AFA6016EFC1889 /* TrackParseableTests.swift */; };
+		939F65644657C8BE647A7E35 /* ChannelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */; };
 		A10001AA /* playSomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10001AB /* playSomApp.swift */; };
 		A10002AA /* Channel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002AB /* Channel.swift */; };
 		A10003AA /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10003AB /* AudioPlayer.swift */; };
@@ -68,6 +69,7 @@
 		A10019AB /* MarqueeText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarqueeText.swift; sourceTree = "<group>"; };
 		A10020AB /* GlassModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassModifiers.swift; sourceTree = "<group>"; };
 		A10021AB /* TrackParseable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackParseable.swift; sourceTree = "<group>"; };
+		D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChannelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -189,6 +191,7 @@
 			children = (
 				77CB7E9B8E0F2ABF189CDA85 /* playSomTests.swift */,
 				10291EE2F1AFA6016EFC1889 /* TrackParseableTests.swift */,
+				D931C8AEF739BADDF92AFB2D /* ChannelTests.swift */,
 			);
 			name = playSomTests;
 			path = playSomTests;
@@ -316,6 +319,7 @@
 			files = (
 				E3E51A7A7E6F395106E010E4 /* playSomTests.swift in Sources */,
 				769E11B41D174E069187F65F /* TrackParseableTests.swift in Sources */,
+				939F65644657C8BE647A7E35 /* ChannelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
