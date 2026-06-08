@@ -257,7 +257,61 @@ When `liveTrack` changes, `RadioViewModel` calls a new method on `NowPlayingServ
 
 ---
 
-## 8. Edge Cases
+## 8. Popover Sizing
+
+The popover is currently fixed at `width: 320, height: 520` in `MenuBarView.swift`, which renders about 5 channel rows visible in the scroll area. To make pinned channels glanceable without scrolling, the popover height becomes a function of pin count.
+
+### 8.1 Formula
+
+```swift
+let visibleRows = max(5, min(10, pinnedService.pinnedIds.count + 2))
+```
+
+| Pinned count | Visible rows | Notes |
+|---|---|---|
+| 0 | 5 | Today's appearance, no behavior change. |
+| 1 | 5 | 1 pinned + 4 unpinned visible. |
+| 3 | 5 | 3 pinned + 2 unpinned visible. |
+| 5 | 7 | 5 pinned + 2 unpinned visible. |
+| 7 | 9 | 7 pinned + 2 unpinned visible. |
+| 8+ | 10 | Capped. Excess pinned channels require scrolling. |
+
+The `+2` keeps at least two unpinned rows reachable without scrolling, so users can still see and click non-pinned channels at a glance.
+
+### 8.2 Height computation
+
+Per-row footprint ≈ 54 pt (38 pt artwork + 14 pt vertical padding + 2 pt `LazyVStack` spacing). Base popover height with 5 visible rows = 520 pt. Each additional visible row adds ≈ 54 pt:
+
+| Visible rows | Frame height |
+|---|---|
+| 5 | 520 |
+| 6 | 574 |
+| 7 | 628 |
+| 8 | 682 |
+| 9 | 736 |
+| 10 | 790 |
+
+These are approximate. Implementation should derive the per-row footprint from the actual layout (artwork size + padding + spacing constants used in `ChannelRow`) rather than hard-coding 54. The section-divider labels ("Pinned" / "All channels", caption2) add ~22 pt total when both groups are visible; account for this in the final frame height when both sections render.
+
+### 8.3 Reactive frame and animation
+
+`MenuBarView`'s `.frame(width: 320, height: 520)` becomes:
+
+```swift
+.frame(width: 320, height: computedHeight)
+.animation(.spring(response: 0.35, dampingFraction: 0.85), value: computedHeight)
+```
+
+`computedHeight` is a computed property on `MenuBarView` (or on `RadioViewModel`) using the formula above. The same `withAnimation` block that animates the row reordering on pin/unpin (see §6.5) drives the height change in lockstep.
+
+### 8.4 Edge cases
+
+- Search active: visible-row count formula still applies (the popover doesn't shrink while typing a search query). Avoids jarring resizes mid-typing.
+- All other popover surfaces (header, now-playing card, search bar, bottom controls) keep their current heights; only the scroll area grows.
+
+---
+
+## 9. Edge Cases
 
 | Case | Behavior |
 |---|---|
@@ -274,7 +328,7 @@ When `liveTrack` changes, `RadioViewModel` calls a new method on `NowPlayingServ
 
 ---
 
-## 9. Acceptance Criteria
+## 10. Acceptance Criteria
 
 1. Pinning a channel moves it to the top of the list; unpinning returns it to listener-count position.
 2. Pin state persists across app restarts.
@@ -286,10 +340,11 @@ When `liveTrack` changes, `RadioViewModel` calls a new method on `NowPlayingServ
 8. Favoriting (star) a song captures the live ICY title, not the stale polled value.
 9. Existing song-Favorites feature is unchanged: same star icon, same `FavoritesService`, same `com.playSom.favoriteSongs` storage key.
 10. Spike-verified: all four SomaFM stream formats deliver ICY metadata.
+11. Popover height grows with pin count per the §8.1 formula, animated, capped at 10 visible rows. Default appearance (no pins) is byte-for-byte identical to today's layout.
 
 ---
 
-## 10. Out of Scope
+## 11. Out of Scope
 
 - ICY `StreamTitle` parsing into separate artist/title fields.
 - Drag-to-reorder of pinned channels.
