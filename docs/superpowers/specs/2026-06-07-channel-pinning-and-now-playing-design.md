@@ -235,17 +235,24 @@ itemMetadataObserver = item.publisher(for: \.timedMetadata)
 
 ### 7.3 ViewModel integration
 
+`Channel` gains a small helper:
+
 ```swift
-var currentTrackDisplay: String {
-    audioPlayer.liveTrack ?? currentChannel?.lastPlaying ?? ""
+extension Channel {
+    func with(lastPlaying: String) -> Channel { /* member-wise copy */ }
 }
 ```
 
-Used by:
-- `NowPlayingView` — replaces direct reads of `channel.lastPlaying`.
-- `toggleCurrentTrackFavorite` — uses `currentTrackDisplay` so the captured favorite is the live, accurate string.
-- `isCurrentTrackFavorite` — same.
-- `MenuBarTooltipUpdater` — subscribes to `audioPlayer.$liveTrack`.
+`RadioViewModel` subscribes to `audioPlayer.$liveTrack` and, when a new live title arrives, replaces `currentChannel` with a copy whose `lastPlaying` is the live string. This single update propagates everywhere automatically:
+
+- `NowPlayingView` reads `channel.lastPlaying` — already the live value.
+- `TrackParseable`-derived properties (`channel.artist`, `channel.trackName`, `channel.bandcampSearchURL`) — already derive from the live string.
+- `toggleCurrentTrackFavorite` reads `channel.lastPlaying` — already captures the live string.
+- `MenuBarTooltipUpdater` subscribes to `$currentChannel` — sees the live string.
+
+`RadioViewModel.refreshChannels()` is adjusted to preserve the live track when reconciling with the 60-second poll: if `audioPlayer.liveTrack` is non-nil, the merged `Channel` uses the live string rather than the polled `lastPlaying`.
+
+This avoids threading a separate `track` parameter through `NowPlayingView` and re-deriving artist/track/bandcamp from it.
 
 ### 7.4 macOS Now-Playing center
 
