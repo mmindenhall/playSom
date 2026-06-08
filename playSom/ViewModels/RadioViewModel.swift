@@ -186,4 +186,14 @@ final class RadioViewModel: ObservableObject {
             self?.togglePlayPause()
         }
     }
+
+    // MARK: - DEBUG Accessors (test-only)
+
+    #if DEBUG
+    /// Test-only: how many Combine subscriptions are currently retained.
+    var debug_cancellableCount: Int { cancellables.count }
+
+    /// Test-only: whether the periodic refresh timer is currently scheduled.
+    var debug_isRefreshTimerScheduled: Bool { refreshTimer != nil }
+    #endif
 }
